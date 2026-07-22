@@ -1,0 +1,16 @@
+/*
+Theme Name:  P'tite Chipie Premium
+Theme URI:   https://ptitechipie.ch/
+Description: Thème enfant Divi — redesign premium « L'Atelier du Savon Suisse » (accueil + fiche produit). Conserve Divi et WooCommerce pour tout le reste du site.
+Author:      P'tite Chipie
+Template:    Divi
+Version:     1.0.0
+License:     GNU General Public License v2 or later
+Text Domain: ptite-chipie-premium
+*/
+
+/* Les styles du redesign sont chargés via functions.php :
+   - assets/css/fonts.css      (polices locales)
+   - assets/css/swiper-bundle.min.css
+   - assets/css/premium.css    (design system + composants)
+   - assets/css/wp-woo.css     (adaptation des gabarits WooCommerce) */

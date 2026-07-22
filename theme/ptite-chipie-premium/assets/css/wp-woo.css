@@ -1,0 +1,133 @@
+/* ==========================================================================
+   Adaptation du balisage natif WordPress / WooCommerce au design premium.
+   (formulaire d'achat, quantités, prix, fil d'Ariane, notices)
+   ========================================================================== */
+
+/* --------------------------------------------- formulaire d'achat natif */
+.ptc-summary form.cart {
+  display: flex;
+  gap: 0.9rem;
+  align-items: stretch;
+  flex-wrap: wrap;
+  margin-block: var(--space-2) var(--space-3);
+}
+
+.ptc-summary form.cart .quantity {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--color-black);
+}
+.ptc-summary form.cart .quantity .qty {
+  width: 64px;
+  height: 54px;
+  border: 0;
+  text-align: center;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 600;
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+.ptc-summary form.cart .quantity .qty::-webkit-outer-spin-button,
+.ptc-summary form.cart .quantity .qty::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+
+/* Boutons +/- injectés par wp-woo.js */
+.ptc-summary form.cart .quantity .ptc-qty-step {
+  width: 48px;
+  height: 54px;
+  background: none;
+  border: 0;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: var(--color-black);
+}
+.ptc-summary form.cart .quantity .ptc-qty-step:hover { background: var(--color-light-gray); }
+
+.ptc-summary form.cart .single_add_to_cart_button {
+  flex: 1;
+  min-width: 220px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2.2rem;
+  min-height: 54px;
+  background: var(--color-black);
+  color: var(--color-white);
+  border: 1px solid var(--color-black);
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.3s var(--ease-premium), color 0.3s var(--ease-premium);
+}
+.ptc-summary form.cart .single_add_to_cart_button:hover {
+  background: var(--color-white);
+  color: var(--color-black);
+}
+.ptc-summary form.cart .single_add_to_cart_button.disabled,
+.ptc-summary form.cart .single_add_to_cart_button:disabled,
+.ptc-summary form.cart .single_add_to_cart_button.is-busy {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+/* Prix natif (avec suffixe /kg de l'extension d'unité) */
+.ptc-summary__price .woocommerce-Price-amount {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 600;
+}
+.ptc-summary__price .mcmp_recalc_price_row .woocommerce-Price-amount,
+.ptc-summary__price .mcmp_recalc_price_row {
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 400;
+  color: var(--color-muted-text);
+}
+.ptc-summary__price del { color: var(--color-muted-text); }
+.ptc-summary__price del .woocommerce-Price-amount { font-size: 1.2rem; font-weight: 400; }
+.ptc-summary__price ins { text-decoration: none; }
+
+/* Cartes produit : prix natifs */
+.ptc-product-card__price .woocommerce-Price-amount { font-size: inherit; font-family: inherit; }
+
+/* -------------------------------------------------------- fil d'Ariane */
+.ptc-breadcrumb.woocommerce-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted-text);
+}
+.ptc-breadcrumb__item + .ptc-breadcrumb__item::before {
+  content: "/";
+  margin-right: 0.6rem;
+  color: var(--color-border);
+}
+.ptc-breadcrumb.woocommerce-breadcrumb a { text-decoration: none; color: inherit; }
+.ptc-breadcrumb.woocommerce-breadcrumb a:hover { text-decoration: underline; }
+
+/* ------------------------------------------------------------- notices */
+.ptc-body .woocommerce-message,
+.ptc-body .woocommerce-info,
+.ptc-body .woocommerce-error {
+  border: 1px solid var(--color-border);
+  border-left: 3px solid var(--color-black);
+  background: var(--color-off-white);
+  color: var(--color-black);
+  padding: 0.9rem 1.2rem;
+  margin-block: var(--space-2);
+  font-size: var(--text-sm);
+  list-style: none;
+}
+.ptc-body .woocommerce-error { border-left-color: #8a1f1f; }
+
+/* Étoiles/notes désactivées visuellement si absentes de la boutique */
+.ptc-product .woocommerce-product-rating:empty { display: none; }
+
+/* Galerie : image native WooCommerce dans notre cadre */
+.ptc-gallery__main .swiper-slide img { width: 86%; height: 86%; object-fit: contain; }

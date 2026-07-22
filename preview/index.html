@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="fr-CH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P’tite Chipie — Savons artisanaux suisses | Aperçu du redesign</title>
+<meta name="description" content="Savon surgras artisanal sans huile de palme Suisse — boutique en ligne P’tite Chipie.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preload" as="image" href="../theme/ptite-chipie-premium/assets/img/banners/hero-lavage-mains-1280.webp">
+<link rel="stylesheet" href="../theme/ptite-chipie-premium/assets/css/fonts.css">
+<link rel="stylesheet" href="../theme/ptite-chipie-premium/assets/css/swiper-bundle.min.css">
+<link rel="stylesheet" href="../theme/ptite-chipie-premium/assets/css/premium.css">
+</head>
+<body class="ptc-body">
+
+<a class="ptc-skip-link" href="#contenu">Aller au contenu</a>
+
+<!-- Bandeau d’annonce (texte réel du site actuel) -->
+<div class="ptc-announce" role="region" aria-label="Annonce">Livraison offerte dès CHF 85.–</div>
+
+<!-- ============================ EN-TÊTE ============================ -->
+<header class="ptc-header">
+  <div class="ptc-header__inner">
+    <div class="ptc-header__left">
+      <button type="button" class="ptc-iconbtn ptc-burger" data-ptc-open-drawer aria-expanded="false" aria-label="Ouvrir le menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <button type="button" class="ptc-iconbtn ptc-header__search-desktop" data-ptc-open-search aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <span class="ptc-iconbtn__label">Rechercher</span>
+      </button>
+    </div>
+
+    <a class="ptc-logo" href="https://ptitechipie.ch/">
+      <img src="../theme/ptite-chipie-premium/assets/img/logo/logo-ptite-chipie-black.png"
+           srcset="../theme/ptite-chipie-premium/assets/img/logo/logo-ptite-chipie-black.png 1x, ../theme/ptite-chipie-premium/assets/img/logo/logo-ptite-chipie-black@2x.png 2x"
+           alt="P’tite Chipie — savon artisanal" width="436" height="207">
+    </a>
+
+    <div class="ptc-header__right">
+      <span class="ptc-lang">
+        <button type="button" class="ptc-lang__current" aria-label="Langue du site : français">FR</button>
+      </span>
+      <a class="ptc-iconbtn" href="https://ptitechipie.ch/mon-compte/" aria-label="Mon compte">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+        <span class="ptc-iconbtn__label">Compte</span>
+      </a>
+      <button type="button" class="ptc-iconbtn ptc-burger" data-ptc-open-search aria-expanded="false" aria-label="Rechercher">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      </button>
+      <a class="ptc-iconbtn" href="https://ptitechipie.ch/panier/" aria-label="Panier, 0 article">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 7h12l1.5 13.5h-15L6 7Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>
+        <span class="ptc-cart-count" aria-hidden="true">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- Recherche plein écran (recherche réelle sur la boutique) -->
+<div class="ptc-search-overlay" role="dialog" aria-modal="true" aria-label="Recherche de produits">
+  <button type="button" class="ptc-iconbtn ptc-search-overlay__close" data-ptc-close-search aria-label="Fermer la recherche">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+  </button>
+  <div class="ptc-search-overlay__inner">
+    <form class="ptc-search-form" role="search" method="get" action="https://ptitechipie.ch/">
+      <label class="ptc-sr-only" for="ptc-search-input">Rechercher des produits</label>
+      <input id="ptc-search-input" type="search" name="s" placeholder="Rechercher un savon…" autocomplete="off" required>
+      <input type="hidden" name="post_type" value="product">
+      <button type="submit" class="ptc-iconbtn" aria-label="Lancer la recherche">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      </button>
+    </form>
+    <p class="ptc-search-overlay__hint">Savon, porte-savon, coffret… La recherche s’effectue dans la boutique P’tite Chipie.</p>
+  </div>
+</div>
+
+<!-- Tiroir de navigation mobile (liens réels) -->
+<div class="ptc-drawer" role="dialog" aria-modal="true" aria-label="Menu principal">
+  <button type="button" class="ptc-drawer__scrim" data-ptc-close-drawer tabindex="-1" aria-hidden="true"></button>
+  <div class="ptc-drawer__panel">
+    <button type="button" class="ptc-iconbtn ptc-drawer__close" data-ptc-close-drawer aria-label="Fermer le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <nav class="ptc-drawer__nav" aria-label="Navigation principale">
+      <a href="https://ptitechipie.ch/">Accueil</a>
+      <a href="https://ptitechipie.ch/categorie-produit/savon/">Savon</a>
+      <a href="https://ptitechipie.ch/categorie-produit/accessoires/">Accessoires</a>
+      <a href="https://ptitechipie.ch/categorie-produit/divers/naturmel/">Natur’Mel</a>
+      <a href="https://ptitechipie.ch/categorie-produit/divers/coffrets-bons-cadeaux/">Coffrets &amp; bons cadeaux</a>
+      <a href="https://ptitechipie.ch/mon-compte/">Mon compte</a>
+      <a class="ptc-drawer__sub" href="https://ptitechipie.ch/notre-philosophie/">Notre philosophie</a>
+      <a class="ptc-drawer__sub" href="https://ptitechipie.ch/points-de-vente/">Points de vente</a>
+      <a class="ptc-drawer__sub" href="https://ptitechipie.ch/contact/">Contact</a>
+    </nav>
+    <p class="ptc-drawer__meta">Livraison offerte dès CHF 85.–<br>lu – je : sur demande · ve – sa – di : fermé</p>
+  </div>
+</div>
+
+<main id="contenu">
+
+  <!-- ============================ HÉRO ============================ -->
+  <section class="ptc-hero" aria-label="À la une">
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide ptc-hero__slide">
+          <div class="ptc-hero__media">
+            <picture>
+              <source type="image/webp" srcset="../theme/ptite-chipie-premium/assets/img/banners/hero-lavage-mains-768.webp 768w, ../theme/ptite-chipie-premium/assets/img/banners/hero-lavage-mains-1280.webp 1280w" sizes="100vw">
+              <img src="../theme/ptite-chipie-premium/assets/img/banners/hero-lavage-mains-1280.jpg" alt="Savon surgras P’tite Chipie utilisé entre les mains, sous l’eau" width="1280" height="363" fetchpriority="high">
+            </picture>
+          </div>
+          <div class="ptc-hero__scrim" aria-hidden="true"></div>
+          <div class="ptc-hero__content">
+            <span class="ptc-eyebrow ptc-hero__text-anim">P’tite Chipie — savon artisanal</span>
+            <h1 class="ptc-hero__title ptc-hero__text-anim">Savons artisanaux suisses</h1>
+            <a class="ptc-btn ptc-btn--light ptc-hero__text-anim" href="https://ptitechipie.ch/categorie-produit/savon/">Découvrir les savons</a>
+          </div>
+        </div>
+        <div class="swiper-slide ptc-hero__slide">
+          <div class="ptc-hero__media">
+            <picture>
+              <source type="image/webp" srcset="../theme/ptite-chipie-premium/assets/img/banners/hero-savons-coeur-768.webp 768w, ../theme/ptite-chipie-premium/assets/img/banners/hero-savons-coeur-1280.webp 1280w, ../theme/ptite-chipie-premium/assets/img/banners/hero-savons-coeur-2000.webp 2000w" sizes="100vw">
+              <img src="../theme/ptite-chipie-premium/assets/img/banners/hero-savons-coeur-1280.jpg" alt="Savons artisanaux en forme de flocon, de cœur et de sourire" width="1280" height="850" loading="lazy">
+            </picture>
+          </div>
+          <div class="ptc-hero__scrim" aria-hidden="true"></div>
+          <div class="ptc-hero__content">
+            <span class="ptc-eyebrow ptc-hero__text-anim">Surgras &amp; saponifiés à froid</span>
+            <p class="ptc-hero__title ptc-hero__text-anim">Naturellement essentiels</p>
+            <a class="ptc-btn ptc-btn--light ptc-hero__text-anim" href="https://ptitechipie.ch/categorie-produit/savon/">Voir la collection</a>
+          </div>
+        </div>
+        <div class="swiper-slide ptc-hero__slide">
+          <div class="ptc-hero__media">
+            <picture>
+              <source type="image/webp" srcset="../theme/ptite-chipie-premium/assets/img/banners/hero-bulles-savon-768.webp 768w, ../theme/ptite-chipie-premium/assets/img/banners/hero-bulles-savon-1280.webp 1280w" sizes="100vw">
+              <img src="../theme/ptite-chipie-premium/assets/img/banners/hero-bulles-savon-1280.jpg" alt="Bulles de savon dans des mains d’enfant" width="1280" height="363" loading="lazy">
+            </picture>
+          </div>
+          <div class="ptc-hero__scrim" aria-hidden="true"></div>
+          <div class="ptc-hero__content">
+            <span class="ptc-eyebrow ptc-hero__text-anim">Pour toute la famille</span>
+            <p class="ptc-hero__title ptc-hero__text-anim">Fabriqués avec soin</p>
+            <a class="ptc-btn ptc-btn--light ptc-hero__text-anim" href="https://ptitechipie.ch/categorie-produit/divers/coffrets-bons-cadeaux/">Offrir un coffret</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ptc-hero__controls">
+      <span class="ptc-hero__counter" aria-hidden="true"><span data-current>01</span>&nbsp;/&nbsp;03</span>
+      <button type="button" class="ptc-arrow ptc-hero__prev" aria-label="Diapositive précédente">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button type="button" class="ptc-arrow ptc-hero__next" aria-label="Diapositive suivante">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ================= MENU CATÉGORIES (libellés réels) ================= -->
+  <nav class="ptc-catmenu" aria-label="Catégories de la boutique">
+    <ul class="ptc-catmenu__list">
+      <li><a href="https://ptitechipie.ch/categorie-produit/savon/">Savon</a></li>
+      <li><a href="https://ptitechipie.ch/categorie-produit/accessoires/">Accessoires</a></li>
+      <li><a href="https://ptitechipie.ch/categorie-produit/divers/naturmel/">Natur’Mel</a></li>
+      <li><a href="https://ptitechipie.ch/categorie-produit/divers/coffrets-bons-cadeaux/">Coffrets &amp; bons cadeaux</a></li>
+      <li><a href="https://ptitechipie.ch/categorie-produit/promotion/">Promotions</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============== CARROUSEL SAVONS HORIZONTAL (signature) ============== -->
+  <section class="ptc-soaps" aria-label="Découvrez nos savons">
+    <div class="ptc-container ptc-soaps__head">
+      <h2 class="ptc-h2">Découvrez nos savons</h2>
+      <p class="ptc-soaps__hint" aria-hidden="true">Faites glisser pour explorer →</p>
+    </div>
+    <div class="swiper">
+      <div class="swiper-wrapper">
+
+        <div class="swiper-slide ptc-soaps__slide" data-color="#afae94">
+          <div class="ptc-soaps__word" aria-hidden="true"><span>Olive</span></div>
+          <img class="ptc-soaps__decor ptc-soaps__decor--tl" src="../theme/ptite-chipie-premium/assets/img/decor/olive.svg" alt="" aria-hidden="true">
+          <img class="ptc-soaps__decor ptc-soaps__decor--br" src="../theme/ptite-chipie-premium/assets/img/decor/olive.svg" alt="" aria-hidden="true">
+          <div>
+            <img class="ptc-soaps__product" src="../theme/ptite-chipie-premium/assets/img/soaps/savon-alep-dici-40-cutout.webp" alt="Savon Alep d’Ici 40 %" width="900" height="780" loading="lazy">
+            <div class="ptc-soaps__panel">
+              <h3 class="ptc-soaps__name">Savon Alep d’Ici 40 %</h3>
+              <p class="ptc-soaps__desc">Savon surgras extra-doux pour tout le corps. Convient à toute la famille.</p>
+              <a class="ptc-btn ptc-btn--ghost" href="https://ptitechipie.ch/produit/savon-alep-dici-40/">Découvrir le savon</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide ptc-soaps__slide" data-color="#d8c5a0">
+          <div class="ptc-soaps__word" aria-hidden="true"><span>Miel</span></div>
+          <img class="ptc-soaps__decor ptc-soaps__decor--tl" src="../theme/ptite-chipie-premium/assets/img/decor/miel.svg" alt="" aria-hidden="true">
+          <img class="ptc-soaps__decor ptc-soaps__decor--br" src="../theme/ptite-chipie-premium/assets/img/decor/miel.svg" alt="" aria-hidden="true">
+          <div>
+            <img class="ptc-soaps__product" src="../theme/ptite-chipie-premium/assets/img/soaps/savon-lune-de-miel-cutout.webp" alt="Savon Lune de Miel" width="588" height="510" loading="lazy">
+            <div class="ptc-soaps__panel">
+              <h3 class="ptc-soaps__name">Savon Lune de Miel</h3>
+              <p class="ptc-soaps__desc">Savon surgras doux pour tout le corps. Convient à toute la famille.</p>
+              <a class="ptc-btn ptc-btn--ghost" href="https://ptitechipie.ch/produit/savon-lune-de-miel-reconvilier-mielsuisse-savonsurgras/">Découvrir le savon</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide ptc-soaps__slide" data-color="#c2c4ce">
+          <div class="ptc-soaps__word" aria-hidden="true"><span>Lavande</span></div>
+          <img class="ptc-soaps__decor ptc-soaps__decor--tl" src="../theme/ptite-chipie-premium/assets/img/decor/lavande.svg" alt="" aria-hidden="true">
+          <img class="ptc-soaps__decor ptc-soaps__decor--br" src="../theme/ptite-chipie-premium/assets/img/decor/lavande.svg" alt="" aria-hidden="true">
+          <div>
+            <img class="ptc-soaps__product" src="../theme/ptite-chipie-premium/assets/img/soaps/savon-lavande-cutout.webp" alt="Savon Lavande" width="587" height="484" loading="lazy">
+            <div class="ptc-soaps__panel">
+              <h3 class="ptc-soaps__name">Savon Lavande</h3>
+              <p class="ptc-soaps__desc">Savon surgras pour tout le corps, aux huiles essentielles de lavande.</p>
+              <a class="ptc-btn ptc-btn--ghost" href="https://ptitechipie.ch/produit/savon-lavande/">Découvrir le savon</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide ptc-soaps__slide" data-color="#d7bfb5">
+          <div class="ptc-soaps__word" aria-hidden="true"><span>Minéral</span></div>
+          <img class="ptc-soaps__decor ptc-soaps__decor--tl" src="../theme/ptite-chipie-premium/assets/img/decor/sel.svg" alt="" aria-hidden="true">
+          <img class="ptc-soaps__decor ptc-soaps__decor--br" src="../theme/ptite-chipie-premium/assets/img/decor/sel.svg" alt="" aria-hidden="true">
+          <div>
+            <img class="ptc-soaps__product" src="../theme/ptite-chipie-premium/assets/img/soaps/savon-sel-rose-himalaya-cutout.webp" alt="Savon Sel rose de l’Himalaya" width="900" height="721" loading="lazy">
+            <div class="ptc-soaps__panel">
+              <h3 class="ptc-soaps__name">Savon Sel rose de l’Himalaya</h3>
+              <p class="ptc-soaps__desc">Savon surgras pour tout le corps. Convient à toute la famille.</p>
+              <a class="ptc-btn ptc-btn--ghost" href="https://ptitechipie.ch/produit/savon-sel-rose-de-lhimalaya-2/">Découvrir le savon</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide ptc-soaps__slide" data-color="#a9bcaa">
+          <div class="ptc-soaps__word" aria-hidden="true"><span>Tea&nbsp;Tree</span></div>
+          <img class="ptc-soaps__decor ptc-soaps__decor--tl" src="../theme/ptite-chipie-premium/assets/img/decor/teatree.svg" alt="" aria-hidden="true">
+          <img class="ptc-soaps__decor ptc-soaps__decor--br" src="../theme/ptite-chipie-premium/assets/img/decor/teatree.svg" alt="" aria-hidden="true">
+          <div>
+            <img class="ptc-soaps__product" src="../theme/ptite-chipie-premium/assets/img/soaps/savon-tea-tree-cutout.webp" alt="Savon Tea Tree" width="593" height="503" loading="lazy">
+            <div class="ptc-soaps__panel">
+              <h3 class="ptc-soaps__name">Savon Tea Tree</h3>
+              <p class="ptc-soaps__desc">Savon surgras pour le visage, à l’huile essentielle de tea tree.</p>
+              <a class="ptc-btn ptc-btn--ghost" href="https://ptitechipie.ch/produit/savon-tea-tree/">Découvrir le savon</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide ptc-soaps__slide" data-color="#c0a28e">
+          <div class="ptc-soaps__word" aria-hidden="true"><span>Patchouli</span></div>
+          <img class="ptc-soaps__decor ptc-soaps__decor--tl" src="../theme/ptite-chipie-premium/assets/img/decor/patchouli.svg" alt="" aria-hidden="true">
+          <img class="ptc-soaps__decor ptc-soaps__decor--br" src="../theme/ptite-chipie-premium/assets/img/decor/patchouli.svg" alt="" aria-hidden="true">
+          <div>
+            <img class="ptc-soaps__product" src="../theme/ptite-chipie-premium/assets/img/soaps/savon-the-seventies-cutout.webp" alt="Savon The Seventies" width="552" height="510" loading="lazy">
+            <div class="ptc-soaps__panel">
+              <h3 class="ptc-soaps__name">Savon The Seventies</h3>
+              <p class="ptc-soaps__desc">Savon surgras pour tout le corps, au patchouli.</p>
+              <a class="ptc-btn ptc-btn--ghost" href="https://ptitechipie.ch/produit/savon-seventies/">Découvrir le savon</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="ptc-container ptc-soaps__footer">
+      <span class="ptc-soaps__counter" aria-hidden="true"><span data-current>01</span>&nbsp;/&nbsp;06</span>
+      <div class="ptc-soaps__nav">
+        <button type="button" class="ptc-arrow ptc-soaps__prev" aria-label="Savon précédent">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <button type="button" class="ptc-arrow ptc-soaps__next" aria-label="Savon suivant">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== CATÉGORIES EN VEDETTE =================== -->
+  <section class="ptc-section" aria-label="Catégories en vedette">
+    <div class="ptc-container">
+      <span class="ptc-eyebrow ptc-reveal">La boutique</span>
+      <h2 class="ptc-h2 ptc-reveal">Explorer l’univers P’tite&nbsp;Chipie</h2>
+      <div class="ptc-cats__grid">
+        <a class="ptc-cat-card ptc-cat-card--wide ptc-reveal" href="https://ptitechipie.ch/categorie-produit/savon/">
+          <span class="ptc-cat-card__media"><img src="../theme/ptite-chipie-premium/assets/img/banners/hero-savons-coeur-1280.jpg" alt="" loading="lazy" width="1280" height="850"></span>
+          <span class="ptc-cat-card__body"><span class="ptc-cat-card__name">Les savons</span><span class="ptc-cat-card__cta">Découvrir</span></span>
+        </a>
+        <a class="ptc-cat-card ptc-reveal" href="https://ptitechipie.ch/categorie-produit/accessoires/porte-savon/">
+          <span class="ptc-cat-card__media"><img src="../theme/ptite-chipie-premium/assets/img/categories/cat-porte-savons-900.webp" alt="" loading="lazy" width="900" height="900"></span>
+          <span class="ptc-cat-card__body"><span class="ptc-cat-card__name">Les porte-savons</span><span class="ptc-cat-card__cta">Découvrir</span></span>
+        </a>
+        <a class="ptc-cat-card ptc-reveal" href="https://ptitechipie.ch/categorie-produit/accessoires/">
+          <span class="ptc-cat-card__media"><img src="../theme/ptite-chipie-premium/assets/img/categories/cat-accessoires-900.webp" alt="" loading="lazy" width="900" height="900"></span>
+          <span class="ptc-cat-card__body"><span class="ptc-cat-card__name">Les accessoires</span><span class="ptc-cat-card__cta">Découvrir</span></span>
+        </a>
+        <a class="ptc-cat-card ptc-reveal" href="https://ptitechipie.ch/categorie-produit/divers/naturmel/">
+          <span class="ptc-cat-card__media"><img src="../theme/ptite-chipie-premium/assets/img/categories/cat-naturmel-900.webp" alt="" loading="lazy" width="900" height="900"></span>
+          <span class="ptc-cat-card__body"><span class="ptc-cat-card__name">Natur’Mel</span><span class="ptc-cat-card__cta">Découvrir</span></span>
+        </a>
+        <a class="ptc-cat-card ptc-reveal" href="https://ptitechipie.ch/categorie-produit/divers/bons-cadeaux/">
+          <span class="ptc-cat-card__media"><img src="../theme/ptite-chipie-premium/assets/img/categories/cat-coffrets-900.webp" alt="" loading="lazy" width="900" height="900"></span>
+          <span class="ptc-cat-card__body"><span class="ptc-cat-card__name">Coffrets, cadeaux, bons</span><span class="ptc-cat-card__cta">Découvrir</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================ HISTOIRE — TEXTE LONG PRÉSERVÉ ================ -->
+  <section class="ptc-story ptc-section" aria-label="Notre histoire">
+    <div class="ptc-container">
+      <div class="ptc-story__grid">
+        <div>
+          <span class="ptc-eyebrow ptc-reveal">Notre philosophie</span>
+          <h2 class="ptc-h2 ptc-reveal">Une savonnerie née d’une passion</h2>
+          <div class="ptc-story__text ptc-story__text--cols ptc-reveal">
+            <p>Depuis toujours, j’accorde une grande importance à mon cadre de vie, que ce soit à travers ma relation avec la nature, mon interaction avec l’environnement, ou les produits que j’utilise et consomme quotidiennement. Si la mondialisation a permis à de nombreux pays de se développer et de nous offrir une multitude de produits et services, cela n’a pas été sans conséquences. Pour y remédier, je crois qu’il est essentiel de revenir à des principes fondamentaux&nbsp;: adopter des gestes responsables et privilégier les produits naturels, de saison et locaux.</p>
+            <p>Il y a un peu plus d’une décennie, j’ai pris conscience que les cosmétiques que j’utilisais au quotidien contenaient des ingrédients nocifs&nbsp;: des graisses de mauvaise qualité, des perturbateurs endocriniens, des conservateurs et des dérivés de la pétrochimie. Dans cette optique, j’ai commencé à chercher des alternatives.</p>
+            <p>Après de nombreuses recherches, lectures et essais – plus ou moins fructueux –, j’ai finalement élaboré mes premiers savons en 2014. Ce qui n’était au départ qu’un test pour mon usage personnel est rapidement devenu un cadeau pour mes proches, puis un produit répondant pleinement à mes exigences. En 2015, j’ai décidé de participer aux marchés locaux afin d’échanger avec vous, de recueillir vos idées et de mieux comprendre vos besoins.</p>
+            <p>Les lois sur les cosmétiques ont évolué au fil des ans, renforçant les exigences de sécurité et de transparence pour les consommateurs. Tous les Dossiers d’Information Produit (DIP) sont disponibles pour chaque recette, garantissant un accès total aux informations sur la composition, la sécurité et l’éthique de chaque formule.</p>
+          </div>
+          <blockquote class="ptc-story__quote ptc-reveal">
+            « Chaque ingrédient est sélectionné avec soin, chaque formule est testée pour sa qualité, chaque produit est préparé avec la plus grande attention. »
+            <cite>Notre philosophie — P’tite Chipie</cite>
+          </blockquote>
+          <p class="ptc-story__more ptc-reveal"><a class="ptc-link" href="https://ptitechipie.ch/notre-philosophie/">Lire notre philosophie</a></p>
+        </div>
+        <figure class="ptc-story__media ptc-reveal">
+          <picture>
+            <source type="image/webp" srcset="../theme/ptite-chipie-premium/assets/img/banners/story-lavande-600.webp 600w, ../theme/ptite-chipie-premium/assets/img/banners/story-lavande-900.webp 900w" sizes="(max-width: 900px) 90vw, 40vw">
+            <img src="../theme/ptite-chipie-premium/assets/img/banners/story-lavande-900.jpg" alt="Savon Lavande P’tite Chipie surmonté de fleurs de lavande séchées" width="800" height="800" loading="lazy">
+          </picture>
+          <figcaption>Savon artisanal — fleurs de lavande</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= NOS ESSENTIELS ======================= -->
+  <section class="ptc-section" aria-label="Nos essentiels">
+    <div class="ptc-container">
+      <div class="ptc-products__head ptc-reveal">
+        <div>
+          <span class="ptc-eyebrow">Sélection de l’atelier</span>
+          <h2 class="ptc-h2">Nos essentiels</h2>
+        </div>
+        <a class="ptc-link" href="https://ptitechipie.ch/categorie-produit/savon/">Tous les savons</a>
+      </div>
+      <div class="ptc-products__grid">
+        <article class="ptc-product-card ptc-reveal">
+          <div class="ptc-product-card__media"><img src="../theme/ptite-chipie-premium/assets/img/products/savon-grenade-600.webp" alt="Savon Grenade" loading="lazy" width="600" height="600"></div>
+          <a class="ptc-product-card__link" href="https://ptitechipie.ch/produit/savon-grenade/">
+            <span class="ptc-product-card__cat">Savon</span>
+            <h3 class="ptc-product-card__name">Savon Grenade</h3>
+          </a>
+          <span class="ptc-product-card__price">CHF&nbsp;9.90</span>
+        </article>
+        <article class="ptc-product-card ptc-reveal">
+          <div class="ptc-product-card__media"><img src="../theme/ptite-chipie-premium/assets/img/products/savon-pain-depices-600.webp" alt="Savon Pain d’épices" loading="lazy" width="600" height="600"></div>
+          <a class="ptc-product-card__link" href="https://ptitechipie.ch/produit/savon-pain-depices/">
+            <span class="ptc-product-card__cat">Savon</span>
+            <h3 class="ptc-product-card__name">Savon Pain d’épices</h3>
+          </a>
+          <span class="ptc-product-card__price">CHF&nbsp;9.90</span>
+        </article>
+        <article class="ptc-product-card ptc-reveal">
+          <div class="ptc-product-card__media"><img src="../theme/ptite-chipie-premium/assets/img/products/savon-framboise-600.webp" alt="Savon Framboise" loading="lazy" width="600" height="600"></div>
+          <a class="ptc-product-card__link" href="https://ptitechipie.ch/produit/savon-framboise-2/">
+            <span class="ptc-product-card__cat">Savon</span>
+            <h3 class="ptc-product-card__name">Savon Framboise</h3>
+          </a>
+          <span class="ptc-product-card__price">CHF&nbsp;9.90</span>
+        </article>
+        <article class="ptc-product-card ptc-reveal">
+          <div class="ptc-product-card__media"><img src="../theme/ptite-chipie-premium/assets/img/products/savon-a-raser-vetiver-600.webp" alt="Savon à raser Vétiver" loading="lazy" width="600" height="600"></div>
+          <a class="ptc-product-card__link" href="https://ptitechipie.ch/produit/savon-a-raser-vetiver/">
+            <span class="ptc-product-card__cat">Savon</span>
+            <h3 class="ptc-product-card__name">Savon à raser Vétiver</h3>
+          </a>
+          <span class="ptc-product-card__price">CHF&nbsp;9.90</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== SAVOIR-FAIRE ======================== -->
+  <section class="ptc-craft" aria-label="Notre savoir-faire">
+    <div class="ptc-craft__media">
+      <picture>
+        <source type="image/webp" srcset="../theme/ptite-chipie-premium/assets/img/banners/hero-atelier-flatlay-1280.webp 1280w, ../theme/ptite-chipie-premium/assets/img/banners/hero-atelier-flatlay-2000.webp 2000w" sizes="100vw">
+        <img src="../theme/ptite-chipie-premium/assets/img/banners/hero-atelier-flatlay-1280.jpg" alt="" loading="lazy" width="1280" height="850">
+      </picture>
+    </div>
+    <div class="ptc-container ptc-craft__inner">
+      <span class="ptc-eyebrow ptc-reveal">L’atelier</span>
+      <h2 class="ptc-h2 ptc-reveal">Saponifiés à froid, en petites séries</h2>
+      <p class="ptc-lead ptc-reveal ptc-lead--oncraft">Des savons surgras imaginés, fabriqués et emballés dans notre atelier, à partir d’ingrédients choisis avec exigence.</p>
+      <ul class="ptc-craft__values">
+        <li class="ptc-reveal"><strong>Fabrication artisanale</strong><span>Chaque savon est préparé à la main, en petites séries.</span></li>
+        <li class="ptc-reveal"><strong>Saponification à froid</strong><span>Un procédé doux qui conserve la glycérine naturelle.</span></li>
+        <li class="ptc-reveal"><strong>Ingrédients bio*</strong><span>*Huiles issues de l’agriculture biologique.</span></li>
+        <li class="ptc-reveal"><strong>Sans huile de palme</strong><span>Des savons surgras suisses, sans huile de palme.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ========================= NEWSLETTER ========================= -->
+  <section class="ptc-newsletter ptc-section" aria-label="Les nouvelles de l’atelier">
+    <div class="ptc-container ptc-newsletter__inner">
+      <span class="ptc-eyebrow ptc-reveal">Restons en contact</span>
+      <h2 class="ptc-h2 ptc-reveal">Les nouvelles de l’atelier</h2>
+      <p class="ptc-lead ptc-reveal ptc-lead--center">Nouveautés, conseils et prochaines dates de marché&nbsp;: suivez la savonnerie sur les réseaux, ou écrivez-nous directement.</p>
+      <div class="ptc-newsletter__social ptc-reveal">
+        <a class="ptc-link" href="https://www.instagram.com/ptitechipie_savonnerie/" rel="noopener">Instagram</a>
+        <a class="ptc-link" href="https://www.facebook.com/Ptite-Chipie-Les-savons-487684641408718/" rel="noopener">Facebook</a>
+        <a class="ptc-link" href="https://ptitechipie.ch/contact/">Nous écrire</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+<!-- ========================== PIED DE PAGE ========================== -->
+<footer class="ptc-footer">
+  <div class="ptc-container">
+    <div class="ptc-footer__grid">
+      <div class="ptc-footer__brand">
+        <img src="../theme/ptite-chipie-premium/assets/img/logo/logo-ptite-chipie-white.png" alt="P’tite Chipie — savon artisanal" width="360" height="171">
+        <p>Savons surgras artisanaux suisses, saponifiés à froid, sans huile de palme.</p>
+        <div class="ptc-footer__social">
+          <a href="https://www.instagram.com/ptitechipie_savonnerie/" aria-label="Instagram P’tite Chipie" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://www.facebook.com/Ptite-Chipie-Les-savons-487684641408718/" aria-label="Facebook P’tite Chipie" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.2 0-1-.1-1.9-.1-1.9 0-3.2 1.1-3.2 3.3V11H9v3h2.3v7h2.2Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <nav aria-label="La boutique">
+        <h2 class="ptc-footer__title">La boutique</h2>
+        <ul>
+          <li><a href="https://ptitechipie.ch/categorie-produit/savon/">Savons</a></li>
+          <li><a href="https://ptitechipie.ch/categorie-produit/accessoires/">Accessoires</a></li>
+          <li><a href="https://ptitechipie.ch/categorie-produit/divers/naturmel/">Natur’Mel</a></li>
+          <li><a href="https://ptitechipie.ch/categorie-produit/divers/coffrets-bons-cadeaux/">Coffrets &amp; bons cadeaux</a></li>
+          <li><a href="https://ptitechipie.ch/categorie-produit/promotion/">Promotions</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Informations">
+        <h2 class="ptc-footer__title">Informations</h2>
+        <ul>
+          <li><a href="https://ptitechipie.ch/notre-philosophie/">Notre philosophie</a></li>
+          <li><a href="https://ptitechipie.ch/points-de-vente/">Points de vente</a></li>
+          <li><a href="https://ptitechipie.ch/retrouvez-toutes-les-infos-pratiques-sur-les-savons-surgras-ptite-chipie/">Info &amp; Actualités</a></li>
+          <li><a href="https://ptitechipie.ch/contact/">Contact</a></li>
+          <li><a href="https://ptitechipie.ch/cgv/">Conditions générales</a></li>
+          <li><a href="https://ptitechipie.ch/impressum/">Impressum</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="ptc-footer__title">L’atelier</h2>
+        <address>
+          <span>Horaires&nbsp;: lu – je&nbsp;: sur demande<br>ve – sa – di&nbsp;: fermé</span>
+          <span>Livraison en Suisse et au Liechtenstein<br>par Poste Suisse — offerte dès CHF&nbsp;85.–</span>
+          <a href="https://ptitechipie.ch/mon-compte/">Mon compte</a>
+          <a href="https://ptitechipie.ch/panier/">Mon panier</a>
+        </address>
+      </div>
+    </div>
+    <div class="ptc-footer__bottom">
+      <span>© <span data-ptc-year>2026</span> P’tite Chipie — Tous droits réservés</span>
+      <div class="ptc-footer__legal">
+        <a href="https://ptitechipie.ch/cgv/">CGV</a>
+        <a href="https://ptitechipie.ch/impressum/">Impressum</a>
+      </div>
+      <div class="ptc-footer__pay" aria-label="Moyens de paiement acceptés">
+        <img src="../theme/ptite-chipie-premium/assets/img/pay/visa.svg" alt="Visa" height="22" width="34">
+        <img src="../theme/ptite-chipie-premium/assets/img/pay/mastercard.svg" alt="Mastercard" height="22" width="34">
+        <span class="ptc-footer__pay-label">TWINT</span>
+        <span class="ptc-footer__pay-label">Virement</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../theme/ptite-chipie-premium/assets/js/vendor/swiper-bundle.min.js" defer></script>
+<script src="../theme/ptite-chipie-premium/assets/js/vendor/gsap.min.js" defer></script>
+<script src="../theme/ptite-chipie-premium/assets/js/premium.js" defer></script>
+</body>
+</html>

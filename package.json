@@ -1,0 +1,18 @@
+{
+  "name": "ptitechipie-redesign",
+  "version": "1.0.0",
+  "description": "Redesign premium P'tite Chipie — thème enfant Divi + aperçu local + QA",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "qa": "node tools/qa.js",
+    "shots": "node tools/qa.js --shots-only",
+    "preview": "python3 -m http.server 8000"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "playwright-core": "^1.61.1"
+  },
+  "private": true
+}

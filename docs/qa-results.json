@@ -1,0 +1,272 @@
+[
+  {
+    "name": "Accueil : aucune erreur console",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Accueil : aucune ressource 404",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Accueil : pas de débordement horizontal (1440)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Accueil : aucun ID dupliqué",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Accueil : un seul H1",
+    "ok": true,
+    "detail": "h1=1"
+  },
+  {
+    "name": "Accueil : en-tête sticky actif au défilement",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Héro : flèche suivante change la diapositive",
+    "ok": true,
+    "detail": "01→02"
+  },
+  {
+    "name": "Héro : flèche précédente fonctionne",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Héro : navigation clavier (flèche droite)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Menu catégories : 5 liens réels ptitechipie.ch",
+    "ok": true,
+    "detail": "https://ptitechipie.ch/categorie-produit/savon/ https://ptitechipie.ch/categorie-produit/accessoires/ https://ptitechipie.ch/categorie-produit/divers/naturmel/ https://ptitechipie.ch/categorie-produit/divers/coffrets-bons-cadeaux/ https://ptitechipie.ch/categorie-produit/promotion/"
+  },
+  {
+    "name": "Savons : flèche suivante met à jour le compteur",
+    "ok": true,
+    "detail": "1→2"
+  },
+  {
+    "name": "Savons : la couleur de fond change",
+    "ok": true,
+    "detail": "rgb(175, 174, 148) vs rgb(216, 197, 160)"
+  },
+  {
+    "name": "Savons : glisser à la souris passe au savon suivant",
+    "ok": true,
+    "detail": "2→3"
+  },
+  {
+    "name": "Savons : navigation clavier",
+    "ok": true,
+    "detail": "3→2"
+  },
+  {
+    "name": "Savons : le clavier reste local (héro inchangé)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Savons : CTA pointe vers une fiche produit réelle",
+    "ok": true,
+    "detail": "https://ptitechipie.ch/produit/savon-lune-de-miel-reconvilier-mielsuisse-savonsurgras/"
+  },
+  {
+    "name": "Savons : pas de débordement horizontal après drag",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Recherche : le voile s’ouvre",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Recherche : focus dans le champ",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Recherche : formulaire vers la boutique réelle",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Recherche : fermeture par Échap",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Accessibilité : lien d’évitement premier focus",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Pied de page : année dynamique",
+    "ok": true,
+    "detail": "2026"
+  },
+  {
+    "name": "Pied de page : quatre colonnes",
+    "ok": true,
+    "detail": "cols=4"
+  },
+  {
+    "name": "Accueil : toutes les images ont un attribut alt",
+    "ok": true,
+    "detail": "0 sans alt"
+  },
+  {
+    "name": "Mobile : pas de débordement horizontal (390)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Mobile : le tiroir de menu s’ouvre",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Mobile : liens du tiroir présents",
+    "ok": true,
+    "detail": "liens=9"
+  },
+  {
+    "name": "Mobile : tiroir fermé par Échap",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Mobile : swipe du carrousel savons",
+    "ok": true,
+    "detail": "02"
+  },
+  {
+    "name": "Produit : aucune erreur console",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : aucune ressource 404",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : un seul H1",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : pas de débordement horizontal",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : fil d’Ariane vers pages réelles",
+    "ok": true,
+    "detail": "https://ptitechipie.ch/ https://ptitechipie.ch/categorie-produit/savon/"
+  },
+  {
+    "name": "Produit : prix affiché",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : prix au kilo affiché",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : stock affiché",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : formulaire vers la boutique réelle",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : ID produit réel (223)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : bouton + de quantité",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : bouton − de quantité",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : limite de stock respectée (max 50)",
+    "ok": true,
+    "detail": "50"
+  },
+  {
+    "name": "Produit : accordéon fermé par défaut",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : accordéon s’ouvre (aria-expanded)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : contenu INCI présent",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : accordéon au clavier (Entrée referme)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : zoom de la galerie",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit : produits liés vers fiches réelles",
+    "ok": true,
+    "detail": "https://ptitechipie.ch/produit/savon-lune-de-miel-reconvilier-mielsuisse-savonsurgras/ https://ptitechipie.ch/produit/savon-sel-rose-de-lhimalaya-2/ https://ptitechipie.ch/produit/savon-lavande/ https://ptitechipie.ch/produit/savon-tea-tree/"
+  },
+  {
+    "name": "Produit mobile : pas de débordement (390)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Produit mobile : barre d’achat sticky visible",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Mouvement réduit : autoplay du héro désactivé",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Mouvement réduit : contenu visible sans animation",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Mouvement réduit : les contrôles restent fonctionnels",
+    "ok": true,
+    "detail": ""
+  }
+]
