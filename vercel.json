@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "/preview/", "permanent": false },
+    { "source": "/produit", "destination": "/preview/produit-savon-alep-dici-40.html", "permanent": false }
+  ]
+}
